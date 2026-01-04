@@ -1,0 +1,52 @@
+Shift Left Testing
+
+Early in SDLC                           
+Prevent defects                      
+Dev / Test                  
+Code & requirements quality   
+Reduces defect cost                   
+Unit tests, TDD           
+
+Shift Right Testing
+
+Late / Post-release
+Learn from real usage
+Production
+User experience & reliability
+Reduces business risk
+Monitoring, A/B testing
+
+
+
+Continuous Testing – Explanation
+
+Continuous Testing is a software testing approach where automated tests are executed continuously at every stage of the software development lifecycle to provide fast feedback on quality and business risk.
+Instead of testing only after development, testing is built into the CI/CD pipeline and runs whenever code is changed, built, or deployed.
+
+How Continuous Testing Works
+Developers commit code
+Automated tests run automatically (unit, API, UI, etc.)
+Results are shared immediately
+Failures stop the pipeline
+Only quality-approved code moves forward
+
+Key Features
+
+Automation-focused testing
+Early and frequent feedback
+Integrated with CI/CD
+Risk-based test execution
+Covers both Shift Left and Shift Right testing
+
+Benefits
+
+Detects defects early
+Reduces cost of fixing bugs
+Speeds up releases
+Improves software quality
+Increases confidence in production deployments
+
+Example
+
+A developer pushes code → unit tests run → API tests validate services → UI smoke tests verify flows → application is deployed → production is monitored.
+
